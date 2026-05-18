@@ -28,4 +28,3 @@ frontend/
 # Database used
 
 mongodb
-mongdbUri = "mongodb+srv://davida929:.ZafyDamien2@usercluster.ygqpyou.mongodb.net/?appName=userCluster"
